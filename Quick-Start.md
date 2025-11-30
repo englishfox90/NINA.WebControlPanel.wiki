@@ -3,9 +3,9 @@
 - **npm** 8+
 - **NINA** running on the target machine
 > **The following NINA Plugins needed:**
-> Advanced API
-> Target Scheduler (not required but will show missing on dashboard until hidden)
-> LiveStack (not required but will show missing on dashboard until hidden)
+> - Advanced API
+> - Target Scheduler (not required but will show missing on dashboard until hidden)
+> - LiveStack (not required but will show missing on dashboard until hidden)
 
 ### Installation
 
